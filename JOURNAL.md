@@ -6,7 +6,7 @@
   ==================================================================
 -->
 
-## 10/28/2025 - Added circuit design   
+## 10/28/2025 3 PM - Added circuit design   
 
 This is my first ever time designing a pcb and I think I did pretty well it's not _good_ but it _should_ work.
 
@@ -18,5 +18,14 @@ The aim is to have a device that logs that altitude (barro and GPS), and locatio
 In 2 ish (I probably under counted) hours I decided on my components created a BOM, did some kicad and read _riveting_ datasheets.
 ![image](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjIyNywicHVyIjoiYmxvYl9pZCJ9fQ==--460ee3f4ed57d526fe0c82c7a93c5378e1dccdaf/image.png)
 ![image](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjIyOCwicHVyIjoiYmxvYl9pZCJ9fQ==--50e5373f44b35e970293cb8f7676a523c1bb89f9/image.png)
+  
+
+## 10/28/2025 4 PM - Routed the PCB  
+
+I have route to route the PCB:
+![image](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjIzNSwicHVyIjoiYmxvYl9pZCJ9fQ==--9175446af74aff93ea59678341093f015931face/image.png)
+I don't think I have done it right because the kicad for the ESp32 doesn't look like the ali express listing model so I shall be asking in the slack.
+
+![image](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjIzNiwicHVyIjoiYmxvYl9pZCJ9fQ==--6deb1d7f652616b88c920fa64b87c9ae5f2b0d43/image.png)
   
 
